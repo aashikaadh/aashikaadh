@@ -15,7 +15,9 @@
 
 - 🎓 BCA Student
 - 💻 Interested in Web Development and Software Development
-- 🌱 Currently learning HTML, CSS, JavaScript, Python, Java, and PHP
+- 🌱 Currently learning HTML, CSS, JavaScript, Python, Java, PHP, C# and .NET
+- 🛠️ Tools: Git, GitHub, Figma and Canva
+- 🗄️ Database: MySQL
 - 📚 Project: Web-Based Bookstore Management System
 - 🎯 Goal: To become a skilled software developer
 - 🤝 Open to learning opportunities and internships
